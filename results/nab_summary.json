@@ -1,0 +1,130 @@
+{
+  "machine_temperature": {
+    "rolling_zscore": {
+      "alerts": 21,
+      "false_positives": 19,
+      "windows": 4,
+      "windows_detected": 2,
+      "precision": 0.09523809523809523,
+      "recall": 0.5,
+      "f1": 0.16,
+      "mean_hours_into_window": 23.333333333333332
+    },
+    "ewma": {
+      "alerts": 7,
+      "false_positives": 5,
+      "windows": 4,
+      "windows_detected": 2,
+      "precision": 0.2857142857142857,
+      "recall": 0.5,
+      "f1": 0.36363636363636365,
+      "mean_hours_into_window": 24.041666666666668
+    },
+    "isolation_forest": {
+      "alerts": 13,
+      "false_positives": 11,
+      "windows": 4,
+      "windows_detected": 2,
+      "precision": 0.15384615384615385,
+      "recall": 0.5,
+      "f1": 0.23529411764705882,
+      "mean_hours_into_window": 33.666666666666664
+    }
+  },
+  "ambient_temperature": {
+    "rolling_zscore": {
+      "alerts": 14,
+      "false_positives": 12,
+      "windows": 2,
+      "windows_detected": 2,
+      "precision": 0.14285714285714285,
+      "recall": 1.0,
+      "f1": 0.25,
+      "mean_hours_into_window": 268.0
+    },
+    "ewma": {
+      "alerts": 2,
+      "false_positives": 2,
+      "windows": 2,
+      "windows_detected": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_hours_into_window": null
+    },
+    "isolation_forest": {
+      "alerts": 26,
+      "false_positives": 19,
+      "windows": 2,
+      "windows_detected": 1,
+      "precision": 0.2692307692307692,
+      "recall": 0.5,
+      "f1": 0.35000000000000003,
+      "mean_hours_into_window": 50.0
+    }
+  },
+  "cpu_utilization": {
+    "rolling_zscore": {
+      "alerts": 16,
+      "false_positives": 16,
+      "windows": 1,
+      "windows_detected": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_hours_into_window": null
+    },
+    "ewma": {
+      "alerts": 15,
+      "false_positives": 15,
+      "windows": 1,
+      "windows_detected": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_hours_into_window": null
+    },
+    "isolation_forest": {
+      "alerts": 53,
+      "false_positives": 46,
+      "windows": 1,
+      "windows_detected": 1,
+      "precision": 0.1320754716981132,
+      "recall": 1.0,
+      "f1": 0.23333333333333334,
+      "mean_hours_into_window": 2.75
+    }
+  },
+  "nyc_taxi": {
+    "rolling_zscore": {
+      "alerts": 0,
+      "false_positives": 0,
+      "windows": 5,
+      "windows_detected": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_hours_into_window": null
+    },
+    "ewma": {
+      "alerts": 0,
+      "false_positives": 0,
+      "windows": 5,
+      "windows_detected": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_hours_into_window": null
+    },
+    "isolation_forest": {
+      "alerts": 80,
+      "false_positives": 75,
+      "windows": 5,
+      "windows_detected": 3,
+      "precision": 0.0625,
+      "recall": 0.6,
+      "f1": 0.11320754716981132,
+      "mean_hours_into_window": 34.666666666666664
+    }
+  }
+}
